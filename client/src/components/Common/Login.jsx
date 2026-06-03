@@ -23,7 +23,7 @@ const Login = ({ setUser }) => {
     try {
       const { data } = await axiosInstance.post("/auth/login", formData);
 
-      // Store token and user so protected pages can call the API after refresh.
+      
       localStorage.setItem("token", data.token);
       localStorage.setItem("user", JSON.stringify(data.user));
       setUser(data.user);
